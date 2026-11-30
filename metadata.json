@@ -1,0 +1,6 @@
+{
+  "name": "OmniBackup Photos",
+  "description": "Sauvegarde automatique et planifiée de photos multi-destinations (USB partitionné par utilisateur & appareil, Cloud, NAS, FTP).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
